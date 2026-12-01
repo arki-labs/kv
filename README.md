@@ -1,4 +1,4 @@
-Read-only mirror of `@arki/kv` v0.6.0. Source and issues: arki-labs/arki. Docs: https://arki.dev/packages/kv. Published 2026-11-23 with provenance https://www.npmjs.com/package/@arki/kv/v/0.6.0#provenance.
+Read-only mirror of `@arki/kv` v0.6.1. Source and issues: arki-labs/arki. Docs: https://arki.dev/packages/kv. Published 2026-12-01 with provenance https://www.npmjs.com/package/@arki/kv/v/0.6.1#provenance.
 
 # @arki/kv
 

@@ -1,6 +1,6 @@
 {
   "name": "@arki/kv",
-  "version": "0.6.0",
+  "version": "0.6.1",
   "description": "Key-value store abstraction with pluggable adapters for ARKI — Redis-backed Keyv client and rate-limiter with TLS auto-detection and Upstash support.",
   "license": "MIT",
   "repository": {
@@ -71,11 +71,11 @@
     "package.json"
   ],
   "dependencies": {
-    "@arki/contracts": "0.4.2",
-    "@arki/env": "0.2.1",
-    "@arki/failure": "0.4.0",
+    "@arki/contracts": "0.4.4",
+    "@arki/env": "0.2.2",
+    "@arki/failure": "0.4.2",
     "@arki/log": "0.4.1",
-    "@arki/schema": "0.3.1",
+    "@arki/schema": "0.3.3",
     "@keyv/redis": "5.1.6",
     "@opentelemetry/api": "^1.9.1",
     "@t3-oss/env-core": "^0.13.11",
@@ -84,8 +84,8 @@
     "rate-limiter-flexible": "^11.2.1"
   },
   "peerDependencies": {
-    "@arki/dot": "^0.11.0",
-    "@arki/http": "^0.5.0"
+    "@arki/dot": "^0.11.1",
+    "@arki/http": "^0.5.1"
   },
   "peerDependenciesMeta": {
     "@arki/dot": {
